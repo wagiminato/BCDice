@@ -1,4 +1,4 @@
-# tutorials
+# BCDice
 
 [![Maintainability](https://api.codeclimate.com/v1/badges/7de5421d1206094621d7/maintainability)](https://codeclimate.com/github/bootjp/tutorials/maintainability)
 ![Go](https://github.com/bootjp/tutorials/workflows/Go/badge.svg)
