@@ -1,8 +1,8 @@
-# vrc_auto_rejoin_tool (VRChatでホームに戻されたときに自動で戻るやつ）
+# tutorials
 
-[![Maintainability](https://api.codeclimate.com/v1/badges/7de5421d1206094621d7/maintainability)](https://codeclimate.com/github/bootjp/vrc_auto_rejoin_tool/maintainability)
-![Go](https://github.com/bootjp/vrc_auto_rejoin_tool/workflows/Go/badge.svg)
-[![FOSSA Status](https://app.fossa.io/api/projects/git%2Bgithub.com%2Fbootjp%2Fvrc_auto_rejoin_tool.svg?type=shield)](https://app.fossa.io/projects/git%2Bgithub.com%2Fbootjp%2Fvrc_auto_rejoin_tool?ref=badge_shield)
+[![Maintainability](https://api.codeclimate.com/v1/badges/7de5421d1206094621d7/maintainability)](https://codeclimate.com/github/bootjp/tutorials/maintainability)
+![Go](https://github.com/bootjp/tutorials/workflows/Go/badge.svg)
+[![FOSSA Status](https://app.fossa.io/api/projects/git%2Bgithub.com%2Fbootjp%2Ftutorials.svg?type=shield)](https://app.fossa.io/projects/git%2Bgithub.com%2Fbootjp%2Ftutorials?ref=badge_shield)
 
 ## what is this?（これはなに？）
 
@@ -37,6 +37,6 @@ VR睡眠して朝起きるとホームに一人でいることを防ぎたくて
 
 
 ## License
-- [![FOSSA Status](https://app.fossa.io/api/projects/git%2Bgithub.com%2Fbootjp%2Fvrc_auto_rejoin_tool.svg?type=large)](https://app.fossa.io/projects/git%2Bgithub.com%2Fbootjp%2Fvrc_auto_rejoin_tool?ref=badge_large)
+- [![FOSSA Status](https://app.fossa.io/api/projects/git%2Bgithub.com%2Fbootjp%2Ftutorials.svg?type=large)](https://app.fossa.io/projects/git%2Bgithub.com%2Fbootjp%2Ftutorials?ref=badge_large)
 - 同梱しているwavファイルは CeVIO の さとうささら を利用しています．
 
